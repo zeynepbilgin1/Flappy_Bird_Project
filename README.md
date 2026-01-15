@@ -1,7 +1,7 @@
 # Flappy Bird Clone
 A browser-based arcade game inspired by the classic Flappy Bird, built using the **Phaser 3** game engine. This project was developed to learn game physics, scene management, and asset handling in a modern game development environment.
 
-![Game Preview](LINK_TO_YOUR_GIF_HERE)
+![Game Preview](![Image](https://github.com/user-attachments/assets/6a9e99fa-e576-4dc6-a076-20c65994424d))
 
 ## About The Project
 This game is a classic infinite runner where the player controls a bird, attempting to fly between columns of green pipes without hitting them.
